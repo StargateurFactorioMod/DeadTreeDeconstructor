@@ -1,9 +1,14 @@
+local icons = {{
+  icon = "__DeadTreeDeconstructor__/thumbnail.png",
+  icon_size = 288,
+}}
+
 local select = {
   mode = "deconstruct",
   entity_type_filters = { "tree" },
   tile_filters = { "tile-unknown" },
   cursor_box_type = "entity",
-  border_color = { r = 1, g = 1, b = 1 }
+  border_color = { r = 1, g = 0, b = 0 }
 }
 
 data:extend({
@@ -12,23 +17,18 @@ data:extend({
     name = "dead-tree-deconstructor",
     action = "lua",
     style = "red",
-    icon = "__DeadTreeDeconstructor__/graphics/dead-tree-deconstructor-64.png",
-    icon_size = 64,
-    small_icon = "__DeadTreeDeconstructor__/graphics/dead-tree-deconstructor-32.png",
-    small_icon_size = 32
+    icons = icons,
+    small_icons = icons,
   },
   {
     type = "selection-tool",
     name = "dead-tree-deconstructor",
     subgroup = "tool",
-    icon = "__DeadTreeDeconstructor__/graphics/dead-tree-deconstructor-64.png",
-    icon_size = 64,
-    small_icon = "__DeadTreeDeconstructor__/graphics/dead-tree-deconstructor-32.png",
-    small_icon_size = 32,
+    icons = icons,
     flags = { "only-in-cursor", "not-stackable", "spawnable" },
     hidden = true,
     stack_size = 1,
     select = select,
-    alt_select = select
-  }
+    alt_select = select,
+  },
 })
