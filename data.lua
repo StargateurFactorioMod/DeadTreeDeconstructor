@@ -4,9 +4,8 @@ local icons = {{
 }}
 
 local select = {
-  mode = "deconstruct",
-  entity_type_filters = { "tree" },
-  tile_filters = { "tile-unknown" },
+  mode = {"deconstruct", "trees" },
+  ignore_cannot_select_tiles = true,
   cursor_box_type = "entity",
   border_color = { r = 1, g = 0, b = 0 }
 }
